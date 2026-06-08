@@ -1,0 +1,13 @@
+# Ignore VS Code settings folder
+.vscode/
+
+# Ignore desktop metadata
+desktop.ini
+
+# Ignore OS files
+Thumbs.db
+.DS_Store
+
+# Ignore temporary files
+*.log
+*.tmp
